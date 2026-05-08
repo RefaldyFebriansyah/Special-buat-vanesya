@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Vanesya ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animations -->
+    <div class="bg-animation">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="star">✨</div>
+        <div class="star">✨</div>
+        <div class="star">✨</div>
+        <div class="star">✨</div>
+        <div class="heart">🤍</div>
+        <div class="heart">🌸</div>
+        <div class="heart">🌷</div>
+    </div>
+
+    <!-- Page 1: Welcome -->
+    <section id="page-1" class="page active">
+        <div class="envelope-wrapper" id="open-btn">
+            <div class="envelope">
+                <div class="envelope-letter">
+                    <div class="letter-text">For You ✨</div>
+                </div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart"></div>
+            </div>
+            <p class="click-text">Klik untuk Membuka 💌</p>
+        </div>
+    </section>
+
+    <!-- Page 2: Message -->
+    <section id="page-2" class="page hidden">
+        <div class="card-container">
+            <div class="card" id="card">
+                <div class="card-decoration top-left">🌸</div>
+                <div class="card-decoration bottom-right">✨</div>
+                <div class="card-content">
+                    <h2 class="card-title">Hi Vanesya,</h2>
+                    <div class="card-img-container">
+                        <img src="assets/vanes1.jpg" alt="Vanesya" class="card-img" id="card-photo">
+                    </div>
+                    <div id="message-container" class="message-text"></div>
+                    <button id="next-btn" class="glow-btn small hidden-btn">
+                        <span id="next-btn-text">Selanjutnya ➡</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
